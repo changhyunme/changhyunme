@@ -1,0 +1,4 @@
+interface:
+  display_name: "공연 악보 취합"
+  short_description: "공유폴더 악보 검색부터 파트별 PDF 취합과 이조 검수까지"
+  default_prompt: "$score-packets로 공연 순서에 맞춰 파트별 악보를 찾고 PDF로 묶어 줘."

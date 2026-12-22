@@ -1,0 +1,5 @@
+PyMuPDF>=1.25,<3
+fonttools>=4.50,<5
+defusedxml>=0.7,<1
+smbprotocol>=1.15,<2
+music21>=9.5,<11
